@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Probability Notes</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+  <!-- Hero -->
+  <section class="hero-section">
+    <h1 class="display-5 fw-bold">Understanding Probability</h1>
+    <p class="lead">Master the art of predicting outcomes with probability concepts and formulas.</p>
+  </section>
+
+  <!-- Content -->
+  <div class="container content-section">
+    
+    <div class="note-card">
+      <h2>1. Introduction to Probability</h2>
+      <p>Probability is the branch of mathematics that deals with the likelihood or chance of different outcomes. It helps in predicting the possibility of future events.</p>
+      <ul>
+        <li><strong>Experiment:</strong> Any process that gives a well-defined result (e.g., tossing a coin).</li>
+        <li><strong>Sample Space (S):</strong> The set of all possible outcomes.</li>
+        <li><strong>Event:</strong> A subset of the sample space (e.g., getting heads).</li>
+        <li><strong>Probability Formula:</strong> P(E) = Number of favorable outcomes / Total outcomes.</li>
+      </ul>
+    </div>
+
+    <div class="note-card">
+      <h2>2. Types of Events</h2>
+      <ul>
+        <li><strong>Simple Event:</strong> An event with only one outcome (e.g., rolling a 3 on a die).</li>
+        <li><strong>Compound Event:</strong> An event with more than one outcome.</li>
+        <li><strong>Independent Events:</strong> The occurrence of one does not affect the other (e.g., tossing two coins).</li>
+        <li><strong>Dependent Events:</strong> The occurrence of one event affects the other (e.g., drawing cards without replacement).</li>
+        <li><strong>Mutually Exclusive Events:</strong> Two events that cannot occur together (e.g., getting head and tail on a single toss).</li>
+      </ul>
+    </div>
+
+    <div class="note-card">
+      <h2>3. Basic Probability Formulas</h2>
+      <ul>
+        <li>P(E) = n(E) / n(S)</li>
+        <li>P(A') = 1 - P(A)</li>
+        <li>P(A ∪ B) = P(A) + P(B) - P(A ∩ B)</li>
+        <li>For independent events: P(A ∩ B) = P(A) × P(B)</li>
+      </ul>
+      <p><strong>Example:</strong> If a coin is tossed, probability of getting head = 1/2.</p>
+    </div>
+
+    <div class="note-card">
+      <h2>4. Conditional Probability</h2>
+      <p>Conditional probability is the probability of an event occurring given that another event has already occurred.</p>
+      <p><strong>Formula:</strong> P(A | B) = P(A ∩ B) / P(B)</p>
+      <p><strong>Example:</strong> If a card drawn from a deck is known to be red, the probability that it is a heart = 1/2.</p>
+    </div>
+
+    <div class="note-card">
+      <h2>5. Bayes’ Theorem</h2>
+      <p>Bayes’ theorem helps in finding the probability of an event based on prior knowledge of related conditions.</p>
+      <p><strong>Formula:</strong> P(A | B) = [P(B | A) × P(A)] / P(B)</p>
+      <p><strong>Example:</strong> Used in real-life scenarios like spam detection and medical diagnosis.</p>
+    </div>
+
+    <div class="note-card">
+      <h2>6. Real-Life Applications</h2>
+      <ul>
+        <li>Predicting weather patterns.</li>
+        <li>Calculating risk in insurance and finance.</li>
+        <li>Data science and machine learning models.</li>
+        <li>Games of chance like dice, cards, and lotteries.</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="nav-buttons ">
+    <button class="btn btn-custom-back" onclick="window.location.href='index.html'">Back</button> 
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

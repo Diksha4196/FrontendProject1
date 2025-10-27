@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Derivatives Notes</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+  <!-- Hero -->
+  <section class="hero-section">
+    <h1 class="display-5 fw-bold">Derivatives Made Easy</h1>
+    <p class="lead">Learn the rules, formulas, and applications of derivatives in calculus.</p>
+  </section>
+
+  <!-- Content -->
+  <div class="container content-section">
+
+    <div class="note-card">
+      <h2>1. Introduction to Derivatives</h2>
+      <p>The derivative of a function measures how the function's value changes as its input changes. It represents the slope of the tangent line to the graph of the function.</p>
+      <ul>
+        <li>If y = f(x), the derivative is denoted by <strong>dy/dx</strong> or <strong>f'(x)</strong>.</li>
+        <li>Derivatives are fundamental in physics, economics, engineering, and more.</li>
+      </ul>
+    </div>
+
+    <div class="note-card">
+      <h2>2. Basic Differentiation Rules</h2>
+      <ul>
+        <li>Power Rule: <code>d/dx [x^n] = n * x^(n-1)</code></li>
+        <li>Constant Rule: <code>d/dx [c] = 0</code></li>
+        <li>Sum/Difference Rule: <code>d/dx [f ± g] = f' ± g'</code></li>
+        <li>Product Rule: <code>d/dx [f * g] = f' * g + f * g'</code></li>
+        <li>Quotient Rule: <code>d/dx [f / g] = (f' * g - f * g') / g²</code></li>
+        <li>Chain Rule: <code>d/dx [f(g(x))] = f'(g(x)) * g'(x)</code></li>
+      </ul>
+    </div>
+
+    <div class="note-card">
+      <h2>3. Common Derivatives</h2>
+      <table class="table table-bordered text-center">
+        <thead class="table-primary">
+          <tr>
+            <th>Function</th>
+            <th>Derivative</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>x^n</td><td>n*x^(n-1)</td></tr>
+          <tr><td>sin x</td><td>cos x</td></tr>
+          <tr><td>cos x</td><td>-sin x</td></tr>
+          <tr><td>tan x</td><td>sec² x</td></tr>
+          <tr><td>e^x</td><td>e^x</td></tr>
+          <tr><td>ln x</td><td>1/x</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note-card">
+      <h2>4. Higher Order Derivatives</h2>
+      <p>Derivatives of derivatives are called higher order derivatives.</p>
+      <ul>
+        <li>Second derivative: <strong>d²y/dx²</strong> or <strong>f''(x)</strong></li>
+        <li>Third derivative: <strong>d³y/dx³</strong> or <strong>f'''(x)</strong></li>
+        <li>Used to study concavity, inflection points, and motion problems in physics.</li>
+      </ul>
+    </div>
+
+    <div class="note-card">
+      <h2>5. Applications of Derivatives</h2>
+      <ul>
+        <li>Finding slope of curves</li>
+        <li>Maxima and minima of functions</li>
+        <li>Motion problems in physics (velocity and acceleration)</li>
+        <li>Optimization problems in economics and engineering</li>
+        <li>Curve sketching</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="nav-buttons ">
+    <button class="btn btn-custom-back" onclick="window.location.href='index.html'">Back</button> 
+  
+    <button class="btn btn-custom-next" onclick="window.location.href='Integration.html'">Next</button>
+  </div>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+body {
+    background-image: url("Images/image.png");
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+  }
+  
+  .hero-section {
+    background-color: #fd850d;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom-left-radius: 80px;
+    border-bottom-right-radius: 80px;
+  }
+  
+  .content-section {
+    margin-top: 40px;
+  }
+  
+  .note-card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    padding: 25px;
+    margin-bottom: 30px;
+    transition: transform 0.3s ease;
+  }
+  
+  .note-card:hover {
+    transform: scale(1.02);
+  }
+  
+  h2 {
+  
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+  }
+  .nav-buttons{
+    position: fixed;
+    bottom: 20px;
+    width: 100%;
+    display:flex;
+    justify-content: space-between;
+    padding: 0 30px;
+  
+  }
+  .btn-custom-back{
+    background-color: #fd850d;
+    color: aliceblue;
+  }
